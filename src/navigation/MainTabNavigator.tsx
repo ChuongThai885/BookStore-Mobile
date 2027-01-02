@@ -1,7 +1,7 @@
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { Ionicons } from "@expo/vector-icons";
 import { MainTabParamList } from "./types";
-import BookListScreen from "../features/books/screen/BookListScreen";
+import BookListScreen from "../features/Product/screen/ProductList";
 import ProfileScreen from "../features/profile/screen/ProfileScreen";
 
 const Tab = createBottomTabNavigator<MainTabParamList>();

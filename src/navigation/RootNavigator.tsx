@@ -1,7 +1,7 @@
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { RootStackParamList } from "./types";
 import MainTabNavigator from "./MainTabNavigator";
-import BookDetailScreen from "../features/books/screen/BookDetail";
+import BookDetailScreen from "../features/Product/screen/ProductDetail";
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
 
